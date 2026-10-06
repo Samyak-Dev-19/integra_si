@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "506862703279",
+    "firebase_url": "https://integra-si-default-rtdb.firebaseio.com",
+    "project_id": "integra-si",
+    "storage_bucket": "integra-si.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506862703279:android:1c652a80681738e1be7a5a",
+        "android_client_info": {
+          "package_name": "com.samya.integraai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDs4nq_2uqZhf3AhtMAxDuhuDo6GEuyANY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
